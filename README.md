@@ -35,6 +35,13 @@ Je conçois et déploie des applications web full-stack, du backend Java / Sprin
 <br/>
 
 <div align="center">
+  <br/>
+  <img src="https://readme.bharatdn.com/api/badges?username=2leno&type=skill-radar&name=2%20leno.&theme=tokyonight" alt="🧭 Skill Radar" width="600" />
+</div>   
+
+<br/>
+
+<div align="center">
   <h2>Contributions</h2>
   <br>
   <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/dev-sire/dev-sire/output/github-contribution-grid-snake-dark.svg" />
